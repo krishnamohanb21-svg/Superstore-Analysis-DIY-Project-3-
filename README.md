@@ -15,20 +15,20 @@ This lack of visibility limits the company's ability to make informed decisions 
 
 This project involves conducting a comprehensive Exploratory Data Analysis (EDA) on the Superstore dataset to uncover sales and profitability trends across products, regions, customer segments, and shipping modes. 
 
-This Dataset Includes 
-Ship Mode : The method used to deliver the order, such as Standard Class, Second Class, First Class, or Same Day.
-Segment :The type of customer, such as Consumer, Corporate, or Home Office.
-Country: The country where the customer or order is located.
-City: The city where the order was placed or delivered.
-State: The state where the customer or order is located.
-Postal Code: The postal or ZIP code of the customer's location.
-Region: The geographical region, such as Central, East, South, or West.
-Category: The main product category, such as Furniture, Office Supplies, or Technology.
-Sub-Category: A more specific product group within a category, such as Chairs, Phones, Binders, or Storage.
-Sales: The total sales amount generated from the order.
-Quantity :The number of products or items sold in the order
-Discount: The discount percentage or rate given on the product or order.
-Profit: The profit or loss earned from the order after considering sales and related costs. A positive value indicates profit, while a negative value indicates loss
+# This Dataset Includes 
+1) Ship Mode : The method used to deliver the order, such as Standard Class, Second Class, First Class, or Same Day.
+2) Segment :The type of customer, such as Consumer, Corporate, or Home Office.
+3) Country: The country where the customer or order is located.
+4) City: The city where the order was placed or delivered.
+5) State: The state where the customer or order is located.
+6) Postal Code: The postal or ZIP code of the customer's location.
+7) Region: The geographical region, such as Central, East, South, or West.
+8) Category: The main product category, such as Furniture, Office Supplies, or Technology.
+9) Sub-Category: A more specific product group within a category, such as Chairs, Phones, Binders, or Storage.
+10) Sales: The total sales amount generated from the order.
+11) Quantity :The number of products or items sold in the order
+12) Discount: The discount percentage or rate given on the product or order.
+13) Profit: The profit or loss earned from the order after considering sales and related costs. A positive value indicates profit, while a negative value indicates loss
 
 # Project Objectives
 
@@ -69,13 +69,13 @@ Company Management - To use the analysis to build the business strategy and to i
 
 # Technologies Used In this Project 
 
-Hardware Requirements
+# Hardware Requirements
 The hardware requirements for performing the Superstore Analysis are:
 RAM – 8.00 GB
 Operating System – Windows 11 
 Processor – Intel(R) Core(TM) i3-1115g4
 Processor speed – 3.00 GHz
-Software Requirements
+# Software Requirements
 The software requirements for performing the Superstore Analysis are:
 Programming Language – Python 
 Development Environment / IDE – Jupyter Notebook 
